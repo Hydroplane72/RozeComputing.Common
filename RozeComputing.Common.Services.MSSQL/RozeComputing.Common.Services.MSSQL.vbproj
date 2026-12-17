@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <RootNamespace>RozeComputing.Common.Services.MSSQL</RootNamespace>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Title>Roze Computing Common Services MSSQL</Title>
     <Description>Provides functionality to be able to connect to mssql in an easy manner.</Description>

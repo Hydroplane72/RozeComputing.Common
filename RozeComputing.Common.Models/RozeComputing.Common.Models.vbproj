@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <RootNamespace>RozeComputing.Common.Models</RootNamespace>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Title>Rose Computing Common Models</Title>
     <Authors>Roze Computing, Matthew Rozendaal</Authors>

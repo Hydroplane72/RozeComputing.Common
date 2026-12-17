@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <RootNamespace>RozeComputing.Common.Services.Logging.MSSQL</RootNamespace>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
