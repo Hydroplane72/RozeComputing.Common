@@ -168,7 +168,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Double"/> that can be used without fear of nulls</returns>
-    Public Function GetDoubleFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Double
+    Public Function GetDoubleFromDataRow(pDataRow As DataRow, pColumnName As String) As Double
         Dim rtnValue As Double = 0
 
         Try
@@ -268,7 +268,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Integer"/> that can be used without fear of nulls</returns>
-    Public Function GetIntegerFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Integer
+    Public Function GetIntegerFromDataRow(pDataRow As DataRow, pColumnName As String) As Integer
         Dim rtnValue As Integer = 0
 
         Try
@@ -367,7 +367,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Decimal"/> that can be used without fear of nulls</returns>
-    Public Function GetDecimalFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Decimal
+    Public Function GetDecimalFromDataRow(pDataRow As DataRow, pColumnName As String) As Decimal
         Dim rtnValue As Decimal = 0
 
         Try
@@ -465,7 +465,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Long"/> that can be used without fear of nulls</returns>
-    Public Function GetLongFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Long
+    Public Function GetLongFromDataRow(pDataRow As DataRow, pColumnName As String) As Long
         Dim rtnValue As Long = 0
 
         Try
@@ -564,7 +564,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Byte"/> that can be used without fear of nulls</returns>
-    Public Function GetByteFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Byte
+    Public Function GetByteFromDataRow(pDataRow As DataRow, pColumnName As String) As Byte
         Dim rtnValue As Byte = 0
 
         Try
@@ -662,7 +662,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Short"/> that can be used without fear of nulls</returns>
-    Public Function GetShortFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Short
+    Public Function GetShortFromDataRow(pDataRow As DataRow, pColumnName As String) As Short
         Dim rtnValue As Short = 0
 
         Try
@@ -760,7 +760,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Int16"/> that can be used without fear of nulls</returns>
-    Public Function GetInt16FromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Int16
+    Public Function GetInt16FromDataRow(pDataRow As DataRow, pColumnName As String) As Int16
         Dim rtnValue As Int16 = 0
 
         Try
@@ -859,7 +859,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Int32"/> that can be used without fear of nulls</returns>
-    Public Function GetInt32FromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Int32
+    Public Function GetInt32FromDataRow(pDataRow As DataRow, pColumnName As String) As Int32
         Dim rtnValue As Int32 = 0
 
         Try
@@ -958,7 +958,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Int64"/> that can be used without fear of nulls</returns>
-    Public Function GetInt64FromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Int64
+    Public Function GetInt64FromDataRow(pDataRow As DataRow, pColumnName As String) As Int64
         Dim rtnValue As Int64 = 0
 
         Try
@@ -1056,7 +1056,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="GUID"/> that can be used without fear of nulls</returns>
-    Public Function GetGUIDFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Guid
+    Public Function GetGUIDFromDataRow(pDataRow As DataRow, pColumnName As String) As Guid
         Dim rtnValue As Guid = Guid.Empty
 
         Try
@@ -1145,7 +1145,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="DateTime"/> that can be used without fear of nulls</returns>
-    Public Function GetDateTimeFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As DateTime
+    Public Function GetDateTimeFromDataRow(pDataRow As DataRow, pColumnName As String) As DateTime
         Dim rtnValue As New DateTime(1900, 1, 1)
 
         Try
@@ -1244,7 +1244,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="DateTimeOffset"/> that can be used without fear of nulls</returns>
-    Public Function GetDateTimeOffsetFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As DateTimeOffset
+    Public Function GetDateTimeOffsetFromDataRow(pDataRow As DataRow, pColumnName As String) As DateTimeOffset
         Dim rtnValue As DateTimeOffset = New DateTime(1900, 1, 1)
 
         Try
@@ -1344,7 +1344,7 @@ Public Class DataRowService
     ''' <param name="pDataRow">The DataRow to look in the data for.</param>
     ''' <param name="pColumnName">The column to look in the <paramref name="pDataRow"/> for.</param>
     ''' <returns>A clean valid <see cref="Boolean"/> that can be used without fear of nulls</returns>
-    Public Function GetBooleanFromDataRowFromDataRow(pDataRow As DataRow, pColumnName As String) As Boolean
+    Public Function GetBooleanFromDataRow(pDataRow As DataRow, pColumnName As String) As Boolean
         Dim rtnValue As Boolean = 0
 
         Try

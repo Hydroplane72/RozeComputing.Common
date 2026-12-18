@@ -12,7 +12,7 @@ Just send the data through the functions and get returned the value cleaned or t
     <PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
     <PackageOutputPath>..\</PackageOutputPath>
     <PackAsTool>False</PackAsTool>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFrameworks>net6.0;net7.0;net8.0;net9.0;net10.0</TargetFrameworks>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
   </PropertyGroup>
