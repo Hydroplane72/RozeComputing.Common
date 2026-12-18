@@ -1,0 +1,52 @@
+name: Publish NuGet packages
+
+on:
+  pull_request:
+    branches: [master]
+    types: [closed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    env:
+      PACKAGE_VERSION: 1.3.9
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Pack packages
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+            version="${PACKAGE_VERSION}-beta.${GITHUB_RUN_NUMBER}"
+          else
+            version="$PACKAGE_VERSION"
+          fi
+          dotnet build RozeComputing.Common.sln \
+            --configuration Release \
+            --property:Version="$version" \
+            --property:PackageVersion="$version" \
+            --property:GeneratePackageOnBuild=false
+          dotnet pack RozeComputing.Common.sln \
+            --configuration Release \
+            --output artifacts/packages \
+            --no-build \
+            --no-restore \
+            --property:Version="$version" \
+            --property:PackageVersion="$version"
+
+      - name: Publish packages
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_AUTH_TOKEN }}
+        run: dotnet nuget push artifacts/packages/*.nupkg --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate
